@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "475585388576",
+    "project_id": "ai-studymate-mca",
+    "storage_bucket": "ai-studymate-mca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:475585388576:android:faff8312047b417bbe9c45",
+        "android_client_info": {
+          "package_name": "com.example.ai_studymate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "475585388576-e28qlcjo6mjb3nl6rqbst5femc7jm52s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4ReSC1UM0w1hjFRZpuVsmKjhMpJsm1c0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "475585388576-e28qlcjo6mjb3nl6rqbst5femc7jm52s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
