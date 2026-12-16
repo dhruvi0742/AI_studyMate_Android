@@ -1,0 +1,21 @@
+@"
+
+# Environment variables and private credentials
+.env
+.env.*
+!.env.example
+!backend/.env.example
+
+# Firebase private service account
+serviceAccountKey.json
+backend/serviceAccountKey.json
+
+# Dependencies
+node_modules/
+backend/node_modules/
+
+# Backup archives
+backend.zip
+"@ | Add-Content .gitignore
+
+git add .gitignore
